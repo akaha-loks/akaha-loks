@@ -1,16 +1,28 @@
-## Hi there 👋
+# Еу, здарова! Добро пожаловать на мой профиль салаги!
 
-<!--
-**akaha-loks/akaha-loks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## С кем же вы имеете дело?
 
-Here are some ideas to get you started:
+Я акаха, великий и не повторимый разработчик! Делаю разного рода "soft" штук).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Чем занимаюсь?
+
+- **Web Development** — Backend, REST API, работа с базами данных и серверная логика. (Чут-чут девопсиком еще (не прям сильно (прям самую малость)))
+- **Automation** — инструменты для автоматизации повседневных задач. ХОЧУ СОЗДАТЬ СВОИХ РОБОТОВ ЧОРТ ПОБЕРИ!
+- **Personal Projects** — собственные приложения, эксперименты и реализация различных идей. Я устал от рекламы на телефоне.
+- **Game Development** — Светлые времена, но сейчас не сильно этой темой увлекаюсь. Хотя...
+
+## Technologies & Tools
+
+<!-- Здесь будут иконки технологий -->
+
+## My Projects
+
+Бум шака лака. Возможно проекты не идеальны, но они с душой сделаны! - (не знаю, о чем этот тип говорит)
+
+## GitHub Stats
+
+<!-- GitHub Statistics -->
+
+---
+
+*Code, build, automate. Repeat.* - *Волшебные слова чат гпт* "аж до слез :,("
